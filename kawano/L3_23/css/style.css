@@ -1,0 +1,50 @@
+/* ページ全体の設定 */
+body {
+    background-color: #1a1a1a;
+    background-image: url("../image/background.png");
+    background-size: 150px 150px;
+    min-height: 100vh;
+    margin: 0;
+    /* 要素を中央寄せ */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* フォント設定 */
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-weight: bold;
+}
+
+/* 日の丸・タイトル・タイマーの設定 */
+#countdown {
+    background-image: url("../image/timer-back.png");
+    position: relative;
+    width: 600px;
+    height: 600px;
+}
+
+/* 日の丸の設定 */
+#sun {
+    width: 100px;
+    height: 100px;
+    background-color: #d7000f;
+    margin: auto;
+    border-radius: 50%;
+    margin-top: 50px;
+}
+
+/* タイトルの設定 */
+p {
+    font-size: 36px;
+    color: #a3201a;
+    text-align: center;
+}
+
+/* タイマーの設定 */
+#time {
+    font-size: 48px;
+    color: #a3201a;
+    text-align: center;
+    padding: 20px;
+    margin: auto;
+}
